@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Duty Alert</string>
+    <string name="app_name_hindi">ड्यूटी अलर्ट</string>
+    <string name="notification_listener_label">Duty Alert WhatsApp Monitor</string>
+    <string name="channel_alarm_name">Duty Alert Alarms</string>
+    <string name="channel_alarm_desc">High-priority alarm notifications when your name or badge number is detected in a duty order.</string>
+    <string name="channel_monitor_name">Duty Alert Background Monitor</string>
+    <string name="channel_monitor_desc">Keeps WhatsApp media monitoring active in the background.</string>
+    <string name="action_dismiss_alarm">Dismiss Alarm</string>
+    <string name="action_open_file">Open File</string>
+</resources>
